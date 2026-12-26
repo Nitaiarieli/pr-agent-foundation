@@ -1,0 +1,13 @@
+[project]
+name = "pr-agent-foundation"
+version = "0.1.0"
+description = "Offline, local-first foundation for a software engineering agent workflow"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+pr-agent = "pr_agent.cli:main"
+
+[tool.unittest]
+# Tests are intended to run later with: python -m unittest discover -s tests -v
